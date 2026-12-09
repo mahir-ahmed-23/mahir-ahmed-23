@@ -2,6 +2,8 @@
 
 I am based in Toronto with a background in Business Technology Management at Toronto Metropolitan University. My projects focus on business analysis, systems analysis, data analytics and data science.
 
+[LinkedIn](https://www.linkedin.com/in/mahir-ahmed-b9058b22b/)
+
 ## Featured project
 
 ### [Support Ticket Intelligence](https://github.com/mahir-ahmed-23/support-ticket-intelligence)
