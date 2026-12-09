@@ -1,6 +1,6 @@
 # Mahir Ahmed
 
-Business Technology Management student at Toronto Metropolitan University, based in Toronto. I am building practical experience in business analysis, systems analysis, data analytics and data science.
+I am based in Toronto with a background in Business Technology Management at Toronto Metropolitan University. My projects focus on business analysis, systems analysis, data analytics and data science.
 
 ## Featured project
 
