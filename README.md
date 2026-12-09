@@ -1,16 +1,25 @@
-## Hi there 👋
+# Mahir Ahmed
 
-<!--
-**mahir-ahmed-23/mahir-ahmed-23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Technology Management student at Toronto Metropolitan University, based in Toronto. I am building practical experience in business analysis, systems analysis, data analytics and data science.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Support Ticket Intelligence](https://github.com/mahir-ahmed-23/support-ticket-intelligence)
+
+A local support desk connecting a defined business workflow, role-based API access, SQL reporting and human-reviewed text classification.
+
+- Python, FastAPI, Streamlit, SQLite, scikit-learn and Plotly.
+- Documented requirements, architecture, metric definitions and reproducible model evaluation.
+- Automated Linux, Windows and macOS checks, plus desktop and narrow-browser journeys.
+
+[Case study](https://github.com/mahir-ahmed-23/support-ticket-intelligence/blob/main/docs/CASE_STUDY.md) · [Screenshots](https://github.com/mahir-ahmed-23/support-ticket-intelligence/blob/main/docs/SCREENSHOTS.md) · [Validation](https://github.com/mahir-ahmed-23/support-ticket-intelligence/blob/main/docs/VALIDATION.md)
+
+## Academic project
+
+**TELUS IoT Network Insights Dashboard** — a team capstone project focused on reporting and dashboard development. Project materials remain private under the project's sharing restrictions.
+
+## Focus
+
+Business requirements and process analysis · SQL and Python · Data visualisation · Model evaluation
+
+I am interested in entry-level business, systems and data analysis opportunities, and junior data science roles.
